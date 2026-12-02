@@ -1,0 +1,92 @@
+{
+  "feed_name": "BOWENS_DIRECTORY",
+  "updated_at": "2026-12-02T00:00:00Z",
+  "account_managers": [
+    {
+      "account_manager_id": 1011,
+      "first_name": "James",
+      "last_name": "Kennedy",
+      "full_name": "James Kennedy",
+      "job_title": "Account Manager",
+      "is_active": true,
+      "contact": {
+        "mobile": "0400001011",
+        "email": "cameronmarkandrew+am1011@gmail.com"
+      }
+    },
+    {
+      "account_manager_id": 1012,
+      "first_name": "Sarah",
+      "last_name": "Williams",
+      "full_name": "Sarah Williams",
+      "job_title": "Account Manager",
+      "is_active": true,
+      "contact": {
+        "mobile": "0400001012",
+        "email": "cameronmarkandrew+am1012@gmail.com"
+      }
+    }
+  ],
+  "branches": [
+    {
+      "branch_code": 24,
+      "branch_name": "Taylors Lakes",
+      "is_active": true,
+      "contact": {
+        "phone": "(03) 9000 0024",
+        "email": "cameronmarkandrew+branch24@gmail.com"
+      },
+      "address": {
+        "suburb": "Taylors Lakes",
+        "state": "VIC",
+        "country": "Australia"
+      },
+      "trading_hours": {
+        "monday": "7:00 AM - 5:00 PM",
+        "tuesday": "7:00 AM - 5:00 PM",
+        "wednesday": "7:00 AM - 5:00 PM",
+        "thursday": "7:00 AM - 5:00 PM",
+        "friday": "7:00 AM - 5:00 PM",
+        "saturday": "8:00 AM - 12:00 PM",
+        "sunday": "Closed"
+      },
+      "holiday_hours": [
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25",
+          "hours_display": "Closed"
+        }
+      ]
+    },
+    {
+      "branch_code": 25,
+      "branch_name": "Tempe",
+      "is_active": true,
+      "contact": {
+        "phone": "(02) 9000 0025",
+        "email": "cameronmarkandrew+branch25@gmail.com"
+      },
+      "address": {
+        "suburb": "Tempe",
+        "state": "NSW",
+        "country": "Australia"
+      },
+      "trading_hours": {
+        "monday": "7:00 AM - 5:00 PM",
+        "tuesday": "7:00 AM - 5:00 PM",
+        "wednesday": "7:00 AM - 5:00 PM",
+        "thursday": "7:00 AM - 5:00 PM",
+        "friday": "7:00 AM - 5:00 PM",
+        "saturday": "8:00 AM - 12:00 PM",
+        "sunday": "Closed"
+      },
+      "holiday_hours": [
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25",
+          "hours_display": "Closed"
+        }
+      ]
+    }
+  ]
+}
